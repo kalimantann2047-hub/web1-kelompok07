@@ -89,3 +89,27 @@ if (addForm && tableBody) {
     showToast("Data peserta berhasil ditambahkan.");
   });
 }
+
+// event.relatedTarget dipakai untuk mengambil nama tim dari tombol pemicu modal
+let selectedRow = null;
+const deleteModal = document.querySelector("#deleteModal");
+if (deleteModal) {
+  deleteModal.addEventListener("show.bs.modal", (event) => {
+    const trigger = event.relatedTarget;
+    selectedRow = trigger ? trigger.closest("tr") : null;
+    const teamName = trigger?.getAttribute("data-team") || "";
+    document.querySelector("#deleteTeamName").textContent = teamName;
+  });
+}
+const confirmDelete = document.querySelector("#confirmDelete");
+if (confirmDelete) {
+  confirmDelete.addEventListener("click", () => {
+    if (selectedRow) {
+      selectedRow.remove();
+      selectedRow = null;
+      updateRows();
+      showToast("Data peserta berhasil dihapus.");
+    }
+    bootstrap.Modal.getOrCreateInstance(deleteModal).hide();
+  });
+}
