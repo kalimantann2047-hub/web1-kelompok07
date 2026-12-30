@@ -10,3 +10,45 @@ Isi nama dan NIM anggota kelompok sesuai pembagian kelompok. Gunakan data sesuai
 | A | Daffie | Isi NIM | Beranda dan Ringkasan |
 | B | Rayhan | Isi NIM | Tentang, Kompetisi, dan Laporan |
 | C | Reva | Isi NIM | Kontak dan Data Peserta |
+
+## Tautan
+- GitHub Pages: isi setelah deployment
+- Repositori: isi tautan repositori kelompok
+
+## Peta halaman
+### Website publik
+- `index.html` — Beranda
+- `tentang.html` — Tentang CodeFest
+- `kompetisi.html` — Kategori, jadwal, dan FAQ
+- `kontak.html` — Formulir pendaftaran simulasi
+
+### Dashboard admin
+- `admin/index.html` — Ringkasan
+- `admin/data.html` — Pengelolaan data peserta
+- `admin/laporan.html` — Laporan
+
+Website publik dan dashboard saling terhubung melalui tautan Admin dan Kembali ke website.
+
+## Cara menjalankan
+1. Ekstrak folder proyek.
+2. Buka folder `codefest` menggunakan Visual Studio Code.
+3. Jalankan `index.html` melalui Live Server atau buka langsung di browser.
+4. Klik menu Admin untuk membuka dashboard.
+5. Di dashboard, buka Data Peserta untuk mencoba pencarian, filter, tambah, dan hapus data.
+
+## Teknologi
+- HTML5
+- CSS3 (Flexbox dan Grid)
+- JavaScript dasar
+- Bootstrap 5.3.3
+
+## Catatan fitur
+- Formulir website hanya melakukan validasi di sisi klien. Tidak ada data yang dikirim ke server.
+- Dashboard menggunakan data contoh yang ditulis di HTML dan dapat berubah selama halaman terbuka. Perubahan akan kembali ke data awal setelah halaman dimuat ulang.
+- Tidak ada login, server, atau basis data sungguhan.
+
+## Sumber aset
+- Foto: Unsplash (tautan gambar tercantum pada atribut `src`).
+- Video contoh: MDN Interactive Examples, berkas `flower.mp4`.
+- Bootstrap: jsDelivr CDN, Bootstrap 5.3.3.
+- Font: Google Fonts (DM Sans dan Plus Jakarta Sans).
