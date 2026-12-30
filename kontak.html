@@ -5,7 +5,11 @@
 <header class="site-header"><div class="container nav-wrap"><a class="brand" href="index.html">Code<span>Fest</span></a><button class="menu-toggle" type="button" aria-label="Buka menu" aria-expanded="false">☰</button><nav class="main-nav" aria-label="Navigasi utama"><a href="index.html">Beranda</a><a href="tentang.html">Tentang</a><a href="kompetisi.html">Kompetisi</a><a href="kontak.html" aria-current="page">Kontak</a><a class="nav-admin" href="admin/index.html">Admin</a></nav></div></header>
 <main><section class="page-hero"><div class="container"><p class="eyebrow">HUBUNGI KAMI</p><h1>Siap bergabung?</h1><p>Isi formulir simulasi pendaftaran berikut.</p></div></section>
 <section class="section container contact-layout"><div><p class="eyebrow">INFORMASI</p><h2>Mulai perjalanan kompetisimu.</h2><p>Jika ada pertanyaan mengenai kategori atau persyaratan, silakan isi formulir ini. Data yang dimasukkan hanya diproses di halaman ini dan tidak dikirim ke server.</p><div class="contact-item"><strong>Email simulasi</strong><span>halo@codefest.example</span></div><div class="contact-item"><strong>Jam layanan</strong><span>Senin–Jumat, 09.00–16.00 WITA</span></div></div>
-</section>
+<form class="form-card" id="registrationForm" novalidate><h2 id="daftar">Formulir pendaftaran</h2><p class="form-note">Gunakan data contoh/fiktif untuk demonstrasi tugas.</p>
+<div class="form-group"><label for="teamName">Nama tim</label><input id="teamName" name="teamName" type="text" required minlength="3" placeholder="Contoh: Byte Squad"><small class="field-error"></small></div>
+<div class="form-group"><label for="leaderName">Nama ketua tim</label><input id="leaderName" name="leaderName" type="text" required placeholder="Nama ketua"><small class="field-error"></small></div>
+<div class="form-group"><label for="email">Email</label><input id="email" name="email" type="email" required placeholder="tim@example.com"><small class="field-error"></small></div>
+</form></section>
 </main>
 <footer class="site-footer"><div class="container footer-row"><div><a class="brand footer-brand" href="index.html">Code<span>Fest</span></a><p>Kompetisi pemrograman fiktif untuk pembelajaran.</p></div><div class="footer-links"><a href="kompetisi.html">Kompetisi</a><a href="admin/index.html">Admin</a></div></div><p class="copyright">© 2026 CodeFest. Proyek simulasi akademik.</p></footer>
 </body></html>
