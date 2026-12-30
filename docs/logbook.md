@@ -1,4 +1,4 @@
-# Logbook Kelompok CodeFest
+# Logbook Kelompok: 07 CodeFest
 
 > Isi logbook secara berkala. Catat pekerjaan sebenarnya dan jangan mengisi commit yang belum dilakukan.
 
