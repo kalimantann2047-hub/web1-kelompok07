@@ -45,3 +45,47 @@ function showAlert(message) {
     alertBox.classList.remove("d-none");
   }
 }
+
+// Modal tambah peserta
+const addForm = document.querySelector("#addForm");
+if (addForm && tableBody) {
+  addForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const team = document.querySelector("#newTeam").value.trim();
+    const leader = document.querySelector("#newLeader").value.trim();
+    const category = document.querySelector("#newCategory").value;
+    const score = document.querySelector("#newScore").value;
+    const alertBox = document.querySelector("#formAlert");
+    alertBox.classList.add("d-none");
+    const duplicate = Array.from(tableBody.rows).some((row) => row.cells[1].textContent.trim().toLowerCase() === team.toLowerCase());
+    if (duplicate) {
+      showAlert("Nama tim sudah terdaftar. Gunakan nama tim yang berbeda.");
+      return;
+    }
+    if (!team || !leader || !category || score === "") {
+      showAlert("Semua kolom wajib diisi.");
+      return;
+    }
+    const row = tableBody.insertRow();
+    const number = tableBody.rows.length;
+    [number, team, leader, category, score].forEach((value) => {
+      const cell = row.insertCell();
+      cell.textContent = value;
+    });
+    const statusCell = row.insertCell();
+    statusCell.appendChild(statusBadge("Menunggu"));
+    const actionCell = row.insertCell();
+    const deleteButton = document.createElement("button");
+    deleteButton.type = "button";
+    deleteButton.className = "btn btn-sm btn-outline-danger";
+    deleteButton.textContent = "Hapus";
+    deleteButton.setAttribute("data-bs-toggle", "modal");
+    deleteButton.setAttribute("data-bs-target", "#deleteModal");
+    deleteButton.setAttribute("data-team", team);
+    actionCell.appendChild(deleteButton);
+    bootstrap.Modal.getOrCreateInstance(document.querySelector("#addModal")).hide();
+    addForm.reset();
+    updateRows();
+    showToast("Data peserta berhasil ditambahkan.");
+  });
+}
