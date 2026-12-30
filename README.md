@@ -7,7 +7,7 @@ Isi nama dan NIM anggota kelompok sesuai pembagian kelompok. Gunakan data sesuai
 
 | Peran | Nama | NIM | Bagian |
 |---|---|---|---|
-| A | Daffie | Isi NIM | Beranda dan Ringkasan |
+| A | Daffie | 2510010115 | Beranda dan Ringkasan |
 | B | Rayhan | Isi NIM | Tentang, Kompetisi, dan Laporan |
 | C | Reva | Isi NIM | Kontak dan Data Peserta |
 
