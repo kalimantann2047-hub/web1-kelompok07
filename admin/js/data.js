@@ -22,3 +22,26 @@ if (searchInput && statusFilter) {
   statusFilter.addEventListener("change", updateRows);
   updateRows();
 }
+
+// Membuat badge status secara aman menggunakan textContent
+function statusBadge(status) {
+  const badge = document.createElement("span");
+  badge.className = "badge " + (status === "Terverifikasi" ? "text-bg-success" : "text-bg-warning");
+  badge.textContent = status;
+  return badge;
+}
+function showToast(message) {
+  const toastElement = document.querySelector("#successToast");
+  const messageElement = document.querySelector("#toastMessage");
+  if (toastElement && messageElement && window.bootstrap) {
+    messageElement.textContent = message;
+    bootstrap.Toast.getOrCreateInstance(toastElement).show();
+  }
+}
+function showAlert(message) {
+  const alertBox = document.querySelector("#formAlert");
+  if (alertBox) {
+    alertBox.textContent = message;
+    alertBox.classList.remove("d-none");
+  }
+}
