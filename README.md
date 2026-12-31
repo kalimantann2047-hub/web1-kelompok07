@@ -12,7 +12,7 @@ Isi nama dan NIM anggota kelompok sesuai pembagian kelompok. Gunakan data sesuai
 | C | Muhammad Muhammad Raihan Rasya | 2510010245 | Kontak dan Data Peserta |
 
 ## Tautan
-- GitHub Pages: isi setelah deployment
+- GitHub Pages: https://kalimantann2047-hub.github.io/web1-kelompok07
 - Repositori: isi tautan repositori kelompok
 
 ## Peta halaman
