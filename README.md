@@ -13,7 +13,7 @@ Isi nama dan NIM anggota kelompok sesuai pembagian kelompok. Gunakan data sesuai
 
 ## Tautan
 - GitHub Pages: https://kalimantann2047-hub.github.io/web1-kelompok07
-- Repositori: isi tautan repositori kelompok
+- Repositori: 
 
 ## Peta halaman
 ### Website publik
