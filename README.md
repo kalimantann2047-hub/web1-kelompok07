@@ -7,7 +7,7 @@ Isi nama dan NIM anggota kelompok sesuai pembagian kelompok. Gunakan data sesuai
 
 | Peran | Nama | NIM | Bagian |
 |---|---|---|---|
-| A | Daffie | 2510010115 | Beranda dan Ringkasan |
+| A | Daffie Nazwa Ramadani | 2510010115 | Beranda dan Ringkasan |
 | B | Muhammad Refa Annizar Noordianto | 2510010396 | Tentang, Kompetisi, dan Laporan |
 | C | Muhammad Muhammad Raihan Rasya | 2510010245 | Kontak dan Data Peserta |
 
